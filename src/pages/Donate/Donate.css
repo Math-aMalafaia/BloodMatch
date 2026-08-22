@@ -1,0 +1,446 @@
+.donate {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 0 2rem;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.donate-hero {
+    min-height: 500px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 4rem;
+}
+
+.donate-hero-content {
+    max-width: 700px;
+}
+
+.donate-tag {
+    display: inline-block;
+
+    margin-bottom: 1.5rem;
+
+    padding: 0.5rem 1rem;
+
+    border-radius: 50px;
+
+    background-color: #ffe5e5;
+
+    color: #c62828;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.donate-hero h1 {
+    margin: 0;
+
+    font-size: clamp(3rem, 6vw, 4.5rem);
+
+    line-height: 1.05;
+
+    color: #171717;
+}
+
+.donate-hero h1 span {
+    color: #c62828;
+}
+
+.donate-hero p {
+    max-width: 650px;
+
+    margin-top: 2rem;
+
+    color: #666;
+
+    font-size: 1.1rem;
+
+    line-height: 1.7;
+}
+
+.donate-hero-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 280px;
+    min-height: 280px;
+
+    border-radius: 50%;
+
+    background-color: #fff0f0;
+
+    font-size: 6rem;
+}
+
+
+/* =========================
+   INTRODUÇÃO
+========================= */
+
+.donate-introduction {
+    display: flex;
+
+    gap: 2rem;
+
+    padding: 5rem 0;
+
+    border-top: 1px solid #eeeeee;
+}
+
+.section-number {
+    color: #c62828;
+
+    font-weight: 800;
+}
+
+.donate-introduction h2 {
+    margin: 0 0 1rem;
+
+    font-size: 2.2rem;
+}
+
+.donate-introduction p {
+    max-width: 750px;
+
+    margin: 0 0 1rem;
+
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   PROCESSO
+========================= */
+
+.donation-process {
+    padding: 5rem 0;
+}
+
+.process-title {
+    margin-bottom: 3rem;
+}
+
+.process-title span {
+    color: #c62828;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.process-title h2 {
+    margin: 0.8rem 0;
+
+    font-size: 2.5rem;
+}
+
+.process-title p {
+    margin: 0;
+
+    color: #666;
+}
+
+.process-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 1rem;
+}
+
+.process-card {
+    position: relative;
+
+    padding: 2rem;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 12px;
+
+    background-color: white;
+
+    transition: 0.2s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.process-number {
+    color: #c62828;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.process-icon {
+    margin: 2rem 0 1.5rem;
+
+    font-size: 2.5rem;
+}
+
+.process-card h3 {
+    margin: 0 0 0.8rem;
+}
+
+.process-card p {
+    margin: 0;
+
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   ANTES DA DOAÇÃO
+========================= */
+
+.before-donation {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 5rem;
+
+    padding: 5rem 0;
+
+    border-top: 1px solid #eeeeee;
+}
+
+.before-content h2 {
+    margin: 1rem 0;
+
+    font-size: 2.5rem;
+}
+
+.before-content p {
+    color: #666;
+
+    line-height: 1.7;
+}
+
+.before-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1.5rem;
+}
+
+.before-item {
+    display: flex;
+
+    gap: 1rem;
+
+    padding-bottom: 1.5rem;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.before-item > span {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 28px;
+    height: 28px;
+
+    border-radius: 50%;
+
+    background-color: #ffe5e5;
+
+    color: #c62828;
+
+    font-weight: 800;
+}
+
+.before-item h3 {
+    margin: 0 0 0.4rem;
+}
+
+.before-item p {
+    margin: 0;
+
+    color: #666;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   AVISO
+========================= */
+
+.donate-warning {
+    display: flex;
+
+    gap: 1rem;
+
+    padding: 1.5rem;
+
+    border-left: 4px solid #c62828;
+
+    background-color: #fff8f8;
+}
+
+.warning-icon {
+    font-size: 1.5rem;
+}
+
+.donate-warning h2 {
+    margin: 0 0 0.5rem;
+
+    font-size: 1.1rem;
+}
+
+.donate-warning p {
+    max-width: 900px;
+
+    margin: 0;
+
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.donate-cta {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 2rem;
+
+    margin: 5rem 0;
+
+    padding: 3rem;
+
+    border-radius: 16px;
+
+    background-color: #c62828;
+
+    color: white;
+}
+
+.donate-cta span {
+    font-size: 0.75rem;
+
+    font-weight: 800;
+
+    opacity: 0.8;
+}
+
+.donate-cta h2 {
+    margin: 0.7rem 0 0;
+
+    font-size: 2.2rem;
+
+    line-height: 1.2;
+}
+
+.donate-button {
+    flex-shrink: 0;
+
+    padding: 0.9rem 1.5rem;
+
+    border-radius: 8px;
+
+    background-color: white;
+
+    color: #c62828;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.donate-button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    .donate-hero {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 3rem 0;
+    }
+
+    .donate-hero-icon {
+        align-self: center;
+
+        min-width: 200px;
+        min-height: 200px;
+
+        font-size: 4rem;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .before-donation {
+        grid-template-columns: 1fr;
+
+        gap: 3rem;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .donate {
+        padding: 0 1rem;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .donate-cta {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 2rem;
+    }
+
+}
