@@ -1,0 +1,582 @@
+.ranking {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 0 2rem;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.ranking-hero {
+    min-height: 500px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 4rem;
+}
+
+.ranking-hero-content {
+    max-width: 700px;
+}
+
+.ranking-tag {
+    display: inline-block;
+
+    margin-bottom: 1.5rem;
+
+    padding: 0.5rem 1rem;
+
+    border-radius: 50px;
+
+    background-color: #ffe5e5;
+
+    color: #c62828;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.ranking-hero h1 {
+    margin: 0;
+
+    font-size: clamp(3rem, 6vw, 4.5rem);
+
+    line-height: 1.05;
+}
+
+.ranking-hero h1 span {
+    color: #c62828;
+}
+
+.ranking-hero p {
+    max-width: 650px;
+
+    margin-top: 2rem;
+
+    color: #666;
+
+    font-size: 1.1rem;
+
+    line-height: 1.7;
+}
+
+.ranking-hero-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 280px;
+    min-height: 280px;
+
+    border-radius: 50%;
+
+    background-color: #fff0f0;
+
+    font-size: 6rem;
+}
+
+
+/* =========================
+   EXPLICAÇÃO
+========================= */
+
+.blood-explanation {
+    display: flex;
+
+    gap: 2rem;
+
+    padding: 5rem 0;
+
+    border-top: 1px solid #eeeeee;
+}
+
+.section-number {
+    color: #c62828;
+
+    font-weight: 800;
+}
+
+.blood-explanation h2 {
+    margin: 0 0 1rem;
+
+    font-size: 2.2rem;
+}
+
+.blood-explanation p {
+    max-width: 800px;
+
+    margin: 0 0 1rem;
+
+    color: #666;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+    margin-bottom: 3rem;
+}
+
+.section-heading > span {
+    color: #c62828;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.section-heading h2 {
+    margin: 0.8rem 0;
+
+    font-size: 2.5rem;
+}
+
+.section-heading p {
+    max-width: 800px;
+
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   BLOOD TYPES
+========================= */
+
+.blood-types {
+    padding: 5rem 0;
+}
+
+.blood-type-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 1rem;
+}
+
+.blood-type-card {
+    padding: 1.5rem;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 12px;
+
+    background-color: white;
+
+    transition: 0.2s ease;
+}
+
+.blood-type-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.blood-type-top {
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+    margin-bottom: 1.5rem;
+}
+
+.blood-symbol {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 10px;
+
+    background-color: #c62828;
+
+    color: white;
+
+    font-weight: 800;
+}
+
+.blood-type-top > span {
+    font-weight: 700;
+}
+
+.blood-type-card > p {
+    min-height: 120px;
+
+    margin: 0;
+
+    color: #666;
+
+    font-size: 0.9rem;
+
+    line-height: 1.6;
+}
+
+.blood-type-info {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    padding-top: 1rem;
+
+    border-top: 1px solid #eeeeee;
+}
+
+.blood-type-info div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0.3rem;
+}
+
+.blood-type-info small {
+    color: #999;
+
+    font-size: 0.7rem;
+}
+
+.blood-type-info strong {
+    font-size: 0.85rem;
+}
+
+.priority.high {
+    color: #c62828;
+}
+
+.priority.medium {
+    color: #e66a00;
+}
+
+.priority.low {
+    color: #555;
+}
+
+
+/* =========================
+   RANKING
+========================= */
+
+.priority-ranking {
+    padding: 5rem 0;
+}
+
+.ranking-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0.8rem;
+}
+
+.ranking-item {
+    display: grid;
+
+    grid-template-columns: 70px 150px 1fr 150px;
+
+    align-items: center;
+
+    gap: 1.5rem;
+
+    padding: 1.5rem;
+
+    border: 1px solid #eeeeee;
+
+    border-radius: 10px;
+
+    background-color: white;
+
+    transition: 0.2s ease;
+}
+
+.ranking-item:hover {
+    border-color: #c62828;
+}
+
+.ranking-item.first {
+    border: 2px solid #c62828;
+
+    background-color: #fff8f8;
+}
+
+.ranking-position {
+    color: #999;
+
+    font-size: 1.2rem;
+
+    font-weight: 800;
+}
+
+.ranking-blood {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0.2rem;
+}
+
+.ranking-blood strong {
+    color: #c62828;
+
+    font-size: 1.8rem;
+}
+
+.ranking-blood span {
+    color: #666;
+
+    font-size: 0.8rem;
+}
+
+.ranking-description p {
+    margin: 0;
+
+    color: #666;
+
+    line-height: 1.5;
+}
+
+.ranking-status {
+    text-align: right;
+}
+
+.ranking-status span {
+    color: #c62828;
+
+    font-size: 0.7rem;
+
+    font-weight: 800;
+}
+
+
+/* =========================
+   COMPATIBILIDADE
+========================= */
+
+.compatibility {
+    padding: 5rem 0;
+}
+
+.compatibility-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1rem;
+}
+
+.compatibility-card {
+    padding: 2rem;
+
+    border-radius: 12px;
+
+    background-color: #fafafa;
+}
+
+.compatibility-card strong {
+    display: block;
+
+    margin-bottom: 0.5rem;
+
+    color: #c62828;
+
+    font-size: 2.5rem;
+}
+
+.compatibility-card span {
+    font-weight: 800;
+}
+
+.compatibility-card p {
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   AVISO
+========================= */
+
+.ranking-warning {
+    display: flex;
+
+    gap: 1rem;
+
+    padding: 1.5rem;
+
+    border-left: 4px solid #c62828;
+
+    background-color: #fff8f8;
+}
+
+.warning-icon {
+    font-size: 1.5rem;
+}
+
+.ranking-warning h2 {
+    margin: 0 0 0.5rem;
+
+    font-size: 1.1rem;
+}
+
+.ranking-warning p {
+    max-width: 900px;
+
+    margin: 0;
+
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.ranking-cta {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 2rem;
+
+    margin: 5rem 0;
+
+    padding: 3rem;
+
+    border-radius: 16px;
+
+    background-color: #c62828;
+
+    color: white;
+}
+
+.ranking-cta span {
+    font-size: 0.75rem;
+
+    font-weight: 800;
+
+    opacity: 0.8;
+}
+
+.ranking-cta h2 {
+    margin: 0.7rem 0 0;
+
+    font-size: 2.2rem;
+
+    line-height: 1.2;
+}
+
+.ranking-button {
+    flex-shrink: 0;
+
+    padding: 0.9rem 1.5rem;
+
+    border-radius: 8px;
+
+    background-color: white;
+
+    color: #c62828;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.ranking-button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 1000px) {
+
+    .blood-type-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ranking-item {
+        grid-template-columns: 60px 130px 1fr;
+    }
+
+    .ranking-status {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .ranking {
+        padding: 0 1rem;
+    }
+
+    .ranking-hero {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 3rem 0;
+    }
+
+    .ranking-hero-icon {
+        align-self: center;
+
+        min-width: 200px;
+        min-height: 200px;
+
+        font-size: 4rem;
+    }
+
+    .blood-type-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ranking-item {
+        grid-template-columns: 45px 100px 1fr;
+
+        gap: 1rem;
+
+        padding: 1rem;
+    }
+
+    .compatibility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ranking-cta {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 2rem;
+    }
+}
