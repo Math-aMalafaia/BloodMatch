@@ -12,7 +12,6 @@ export default function Header() {
                 <Link to="/">Inicio</Link>
                 <Link to="/doar">Doar</Link>
                 <Link to="/ranking">Ranking</Link>
-                <Link to="/perfil">Perfil</Link>
             </nav>
         </header>
     );
