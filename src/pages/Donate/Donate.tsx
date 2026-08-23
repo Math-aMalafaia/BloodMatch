@@ -1,5 +1,6 @@
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
+import Checklist from "../Checklist/Checklist";
 import "./Donate.css";
 
 export default function Donate() {
@@ -322,6 +323,10 @@ export default function Donate() {
                     </a>
 
                 </section>
+
+
+                {/* CHECKLIST + QUIZ DE APTIDÃO */}
+                <Checklist />
 
             </main>
 

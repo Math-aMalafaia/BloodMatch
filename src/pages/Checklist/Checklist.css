@@ -1,0 +1,214 @@
+.eligibility {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    scroll-margin-top: 2rem;
+}
+
+.eligibility .section-heading span {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #dc2626;
+    margin-bottom: 0.5rem;
+}
+
+.eligibility .section-heading h2 {
+    font-size: 1.9rem;
+    margin: 0 0 0.5rem;
+}
+
+.eligibility .section-heading p {
+    color: #555;
+    max-width: 620px;
+}
+
+/* CHECKLIST */
+.checklist-list {
+    list-style: none;
+    margin: 2rem 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0.9rem;
+}
+
+.checklist-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+}
+
+.checklist-list li span {
+    color: #16a34a;
+    font-weight: 700;
+}
+
+.checklist-list li p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #333;
+    line-height: 1.4;
+}
+
+/* BOTÕES */
+.eligibility-button {
+    background: #dc2626;
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 999px;
+    padding: 0.85rem 1.75rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.eligibility-button:hover:not(:disabled) {
+    background: #b91c1c;
+}
+
+.eligibility-button:disabled {
+    background: #f3a3a3;
+    cursor: not-allowed;
+}
+
+.eligibility-button.secondary {
+    background: #111;
+    margin-top: 1rem;
+}
+
+.eligibility-button.secondary:hover {
+    background: #333;
+}
+
+/* QUIZ */
+.eligibility-quiz {
+    margin-top: 3rem;
+    border-top: 1px solid #eee;
+    padding-top: 2.5rem;
+}
+
+.eligibility-quiz h3 {
+    font-size: 1.4rem;
+    margin: 0 0 0.4rem;
+}
+
+.eligibility-quiz > p {
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.quiz-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.quiz-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+}
+
+.quiz-item p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #222;
+    flex: 1;
+    min-width: 220px;
+}
+
+.quiz-options {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.quiz-options button {
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #333;
+    font-weight: 600;
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.quiz-options button:hover {
+    border-color: #dc2626;
+}
+
+.quiz-options button.active {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #fff;
+}
+
+/* RESULTADO */
+.eligibility-result {
+    margin-top: 2rem;
+    border-radius: 16px;
+    padding: 1.75rem;
+    border: 1px solid;
+}
+
+.eligibility-result.eligible {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.eligibility-result.not-eligible {
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.eligibility-result h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.2rem;
+}
+
+.eligibility-result ul {
+    margin: 0 0 1rem;
+    padding-left: 1.2rem;
+    color: #7f1d1d;
+}
+
+.eligibility-result ul li {
+    margin-bottom: 0.3rem;
+    font-size: 0.92rem;
+}
+
+.eligibility-disclaimer {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 0 0 1rem;
+}
+
+.eligibility-result-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.eligibility-result-actions .eligibility-button.secondary {
+    margin-top: 0;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    .quiz-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
