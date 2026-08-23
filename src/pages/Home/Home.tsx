@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
 import "./Home.css";
@@ -28,9 +29,9 @@ export default function Home() {
                             o acesso à informação sobre a doação de sangue.
                         </p>
 
-                        <a href="/doar" className="hero-button">
+                        <Link to="/doar" className="hero-button">
                             Quero doar sangue ❤️
-                        </a>
+                        </Link>
                     </div>
 
                     <div className="hero-image">
@@ -122,9 +123,9 @@ export default function Home() {
                             depende da participação dos doadores.
                         </p>
 
-                        <a href="/doar" className="impact-button">
+                        <Link to="/doar" className="impact-button">
                             Saiba como doar →
-                        </a>
+                        </Link>
                     </div>
 
                     <div className="impact-card">
@@ -217,9 +218,9 @@ export default function Home() {
                         </h2>
                     </div>
 
-                    <a href="/doar" className="cta-button">
+                    <Link to="/doar" className="cta-button">
                         Quero doar sangue ❤️
-                    </a>
+                    </Link>
 
                 </section>
 
